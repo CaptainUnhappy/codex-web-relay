@@ -30,6 +30,6 @@
   "description": "Self-hosted mobile access to Codex App Server",
   "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
-    "playwright": "1.64.1"
+    "playwright": "1.65.1"
   }
 }
